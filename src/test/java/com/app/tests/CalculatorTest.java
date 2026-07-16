@@ -25,4 +25,9 @@ public class CalculatorTest {
   public void testDiv() {
     assertEquals(2, Calculator.div(10, 5));
   }
+
+  @Test
+  public void testDiv2() {
+    assertEquals(2, Calculator.div(20, 5));
+  }
 }
